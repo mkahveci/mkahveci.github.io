@@ -1,5 +1,12 @@
 [
   {
+    "repo": "mkahveci/mkahveci.github.io",
+    "message": "Update repo_commits.json",
+    "url": "https://github.com/mkahveci/mkahveci.github.io/commit/284d30f1d3a07a9801f4101f76f505a97949e7dc",
+    "author": "github-actions[bot]",
+    "date": "2026-12-06T05:54:53Z"
+  },
+  {
     "repo": "mkahveci/latex-workspace",
     "message": "Auto-sync 2026-12-05 23:47 (2 files)",
     "url": "https://github.com/mkahveci/latex-workspace/commit/0381d7ed2ff7b6273ed91555a0a4675c3697dce5",
@@ -1048,13 +1055,6 @@
     "url": "https://github.com/mkahveci/mkahveci.github.io/commit/6def806a76e5b9b6091e0d8cdcf0f238fc890114",
     "author": "github-actions[bot]",
     "date": "2026-08-29T05:44:14Z"
-  },
-  {
-    "repo": "mkahveci/mkahveci.github.io",
-    "message": "Update repo_commits.json",
-    "url": "https://github.com/mkahveci/mkahveci.github.io/commit/edab73269512a38d745d587031fe197f15fa4c52",
-    "author": "github-actions[bot]",
-    "date": "2026-08-28T09:40:09Z"
   },
   {
     "repo": "mkahveci/kahveci.pw",
